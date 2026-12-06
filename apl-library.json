@@ -1,0 +1,20 @@
+{
+  "name": "business_rules",
+  "package": "business-rules",
+  "version": "1.0.0",
+  "title": "مكتبة business_rules — مكتبة business_rules للغة APL للغة APL",
+  "description": "مكتبة business_rules للغة APL. كلمات عربية للغة APL تلف حزمة business_rules.",
+  "entry": "business_rules_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "business-rules"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "business_rules"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-business_rules"
+}
